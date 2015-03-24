@@ -57,6 +57,7 @@ for example
 5b: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/data/init_data.sql'` 
 
 for cleaning database you can use
+
 5c: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/drop_tables.sql'`
 
 Port Configuration
