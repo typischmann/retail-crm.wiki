@@ -50,12 +50,15 @@ for example
 
 5a: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/create_db.sql' `
 
-5b: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/data/init_data.sql'` for cleaning database you can user 
+5b: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/data/init_data.sql'` 
 
+for cleaning database you can use
 5c: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/drop_tables.sql'`
 
 Port Configuration
 
 Web:8080 
+
 Web Service:9090 
+
 DataBase:5432
