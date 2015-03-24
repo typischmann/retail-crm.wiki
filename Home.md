@@ -48,11 +48,11 @@ Note: you need to create your schema in order to create the tables. run the sql 
 
 for example 
 
-5a: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/create_db.sql' 
+5a: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/create_db.sql' `
 
-5b: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/data/init_data.sql' for cleaning database you can user 
+5b: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/data/init_data.sql'` for cleaning database you can user 
 
-5c: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/drop_tables.sql'
+5c: `\i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/drop_tables.sql'`
 
 Port Configuration
 
