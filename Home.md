@@ -36,7 +36,7 @@ Log --> n/a
 
 Create DataBase: 1. Download/Install Postgres http://www.postgresql.org/download/
 
-    Create a new database with name "Test" in user "postgres". If you want give another database name or user name, don't forget change the spring configurations in all relevant module. for example: <!--Here,you should give another specified database name--> <!--Here,you should give another specified user name--> <!--Here,you should give another specified password-->
+    Create a new database with name "Test" in user "postgres". If you want give another database name or user name, don't forget change the spring configurations in all relevant module.  TODO:hibernate.properties
 
 3.create a schema named "dbo" under Test
 
@@ -46,8 +46,16 @@ Note: you need to create your schema in order to create the tables. run the sql 
 
     run the sql scripts under the retail-crm-services/src/main/resources/sql
 
-for example 5a: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/create_db.sql' 5b: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/data/init_data.sql' for cleaning database you can user 5c: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/drop_tables.sql'
+for example 
+
+5a: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/create_db.sql' 
+
+5b: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/data/init_data.sql' for cleaning database you can user 
+
+5c: \i 'D:/workspace/retail-crm/retail-crm-services/src/main/resources/sql/drop_tables.sql'
 
 Port Configuration
 
-Web:8080 Web Service:9090 DataBase:5432
+Web:8080 
+Web Service:9090 
+DataBase:5432
