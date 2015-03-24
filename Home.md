@@ -34,9 +34,13 @@ Test --> Unit Test JUnit
 
 Log --> n/a
 
-Create DataBase: 1. Download/Install Postgres http://www.postgresql.org/download/
+Create DataBase: 
 
-    Create a new database with name "Test" in user "postgres". If you want give another database name or user name, don't forget change the spring configurations in all relevant module.  TODO:hibernate.properties
+1. Download/Install Postgres http://www.postgresql.org/download/
+
+    Create a new database with name "Test" in user "postgres". If you want give another database name or user name, don't forget change the spring configurations in all relevant module.  
+
+2.TODO:hibernate.properties, given the username and password as well as another related configuration
 
 3.create a schema named "dbo" under Test
 
